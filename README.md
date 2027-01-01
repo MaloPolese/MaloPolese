@@ -22,7 +22,7 @@
 
 ### 🧙🏻‍♀️ About me:
 
-- 👨🏻‍💻 I for work for an aircraft manufacturer
+- 👨🏻‍💻 I work for an aircraft manufacturer
 - 🇫🇷 I'm french
 </div>
 
